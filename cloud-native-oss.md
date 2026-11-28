@@ -1,0 +1,100 @@
+# Cloud Native & Open Source Events
+
+Conference talks, keynotes, workshops and community sessions delivered
+at cloud native and open source events.
+
+[Back to Conferences & Talks](README.md)
+
+---
+
+1. KCD Provence, France, December 2026:
+
+2. OSS Summit Japan, December 2026:
+   
+3. GreenIO Paris, December 2026:
+
+4. Cloud Native AI Summit, December 2026:
+
+5. KCD Porto, November 2026:
+
+6. Cloud Native Days Denmark, November 2026:
+   
+7. KubeCon + CloudNativeCon North America, Salt Lake City, November 2026: 
+   
+8. Observability Day, Salt Lake City, November 2026:
+
+9. Maintainer Summit, Salt Lake City, November 2026:  
+
+10. Cloud Native Ciudad de Mexico: Carbon as a First-Class Signal: Designing a Standard for OpenTelemetry, https://ocgroups.dev/cncf/group/e5vgp72/event/deesvtm
+   
+11. Cloud Native Days Norway: Observing Kubernetes Policies with Kyverno and VictoriaMetrics; https://2026.cloudnativedays.no/speaker/diana-todea
+    
+12. Cloud Native Bucharest, Sustainability Month, Keynote: Carbon as a First-Class Signal: Designing a Standard for OpenTelemetry, https://ocgroups.dev/cncf/group/q8h223s/event/4wqs2ud
+   
+13. FHCN Fundación Hispana de Cloud Native is live now: Carbono como señal de primer nivel: diseñando un estándar para OpenTelemetry |. Ep. 216, https://www.youtube.com/watch?v=IO3aAFpOqXk
+
+14. Cloud Native Quito: Carbono como señal de primer nivel: diseñando un estándar para OpenTelemetry, https://ocgroups.dev/cncf/group/h98kypy/event/xh9qjcq
+   
+15. Cloud Native Rabat, October 2026: Carbon as a First-Class Signal: Designing a Standard for OpenTelemetry, https://ocgroups.dev/cncf/group/j4uafrf/event/tfwy223
+   
+16. OTel in Practice: How can I contribute to OTel if I'm not a developer?, https://www.youtube.com/watch?v=3zwtNs9TbE0
+   
+17. Observability EU Summit, Carbon as a First-Class Signal: Designing a Standard for OpenTelemetry, October 2026: https://events.linuxfoundation.org/observability-summit-europe/program/schedule/?id=1269996
+   
+18. GreenIO London, October 2026: You already have what you need: Open Source GreenOps in Practice, https://greenio.tech/conference/22/london-2026-september
+   
+19. Cloud Native Days Austria, September 2026: How to defeat OTel' silent killer: the performance overhead, https://www.youtube.com/watch?v=OolHw9MJ37Y&list=PLcMwH4f9MXB4&index=5
+
+20. KCD Istanbul, Turkey, July 2026: Observing Kubernetes Policies with Kyverno and VictoriaMetrics, https://kcd.ist/sessions/
+
+21. KCD New York, USA, June 2026: Observing Kubernetes Policies with Kyverno and VictoriaMetrics, and Telemetry that Matters panel: https://kcdnewyork.com/schedule/
+
+22. Open Source NA Summit, Minneapolis, USA, May 2026: https://osselcna2026.sched.com/event/2JQyi/day-2-neurodiversity-moving-beyond-fundamentals-with-merge-forward-ryan-etten-rhca-red-hat-diana-todea-victoriametrics, https://www.youtube.com/watch?v=KBfQwX2N8-U
+   
+23. Observability NA Summit, Minneapolis, USA, May 2026: https://www.youtube.com/watch?v=QyOX0GHd0Ug
+
+24. Cloud Native Panama, online, April 2026: https://community.cncf.io/events/details/cncf-cloud-native-panama-presents-meetup-online-greener-observability-a-journey-toward-sustainable-monitoring-through-open-source-innovation-w-diana-todea/, https://www.linkedin.com/events/7447523520995241984/, https://www.youtube.com/watch?v=KxblaK8fjbQ
+
+25. KubeCon EU Amsterdam, Platform Engineering Day, March 2026: https://youtu.be/Fn2gSOsp9TA?si=axpYW9FqNtXYTb4i
+   
+26. KubeCon EU Amsterdam, Platform Engineering Day, March 2026: https://youtu.be/dVCN3bwumTg?si=3tXQT3LENgB4UTlG
+   
+27. KubeCon EU Amsterdam, March 2026, Cloud Native University: https://www.youtube.com/watch?v=nNDNw84Uuqg
+   
+28. KubeCon EU Amsterdam, leading the Neurodiversity Commmunity Hub session, March 2026: https://kccnceu2026.sched.com/event/2IWqL/neurodiversity-at-work-practical-tools-open-source-paths-and-inclusive-community-building
+
+29. Scale23x, Cloud Native Days LA, March 2026: https://www.socallinuxexpo.org/scale/23x/presentations/green-observability-what-needs-shuffle-open-source, https://www.youtube.com/live/TRw0bsrtCjA?t=16296s
+
+30. Container Days London, February 2026: https://www.containerdays.io/containerdays-london-2026/agenda/
+
+31. Cloud Native Days France, Paris, February 2026: https://youtu.be/la8coUmqriQ?si=9JMBKON7rz6fYNpC
+   
+32. FOSDEM, Brussels, January 2026: https://fosdem.org/2026/schedule/speaker/diana_todea/ 
+
+33. Cloud Native Valencia, Valencia, November 2025: https://youtu.be/KbvaQfPoUCQ?si=6NuVHd4tqeyR_nY6&t=2373
+   
+34. Cloud Native LATAM Summit Virtual, November 2025: https://cloud-native-latam-summit.sessionize.com/session/1046922, https://www.youtube.com/watch?v=hoyGwC7i-SI
+
+35. Cloud Native Sustainability Month, Barcelona Edition, November 2025: https://www.meetup.com/cloud-native-bcn/events/311460252/
+
+36. OSMC, Nuremberg, Germany, November 2025: https://www.youtube.com/watch?v=1ynHP_RZFDM
+   
+37. Cloud Native Rejekts, Atlanta, November 2025: Merge-Forward lightning talk: https://www.youtube.com/watch?v=JE5B7WmPIgs, OpenTelemetry lightning talk: https://youtu.be/b1Pdv4RSR78?si=hRUgd9Li9D16ELia
+   
+38. Cloud Native Bergen, October 2025: https://2025.cloudnativebergen.dev/speaker/diana-todea, https://youtu.be/eVDBqKcDXpU
+   
+39. PromCON EU, October 2025: https://www.youtube.com/live/SzSUa5y7Ji0?si=maeQvwqIqxNilch_
+   
+40. Cloud Native Days Austria, September 2025: https://cloudnativedays.at/; https://www.youtube.com/watch?v=nPrxpEE5GpY
+   
+41. Cloud Native Kuala Lumpur, September 2025: https://www.youtube.com/watch?v=PEl83PLUook
+
+42. Cloud Native Santo Domingo, Virtual, July 2025: https://community.cncf.io/events/details/cncf-cloud-native-santo-domingo-presents-from-zero-to-developer-my-one-year-serendipity-journey-with-opentelemetry/, https://youtu.be/NEt5tPLwryw?si=VEC_eT_u61Hv5bZj
+
+43. OTel Community Day 2025, Denver, US, June 2025: "From zero to developer: my one year serendipity journey with OpenTelemetry", https://www.youtube.com/watch?v=wWON2NT41lE
+
+44. Cloud Native Days Romania, May 2025: "From zero to developer: my one year serendipity journey with OpenTelemetry", https://youtu.be/K61o4Z1gTxw?si=1RKPbFFAHaOyHKTC 
+   
+45. KCD Accra, Ghana, virtual, December 2024: " Open source observability for private clouds: mission impossible or not?", https://community.cncf.io/events/details/cncf-kcd-ghana-presents-kcd-accra-2024/
+   
+46. Open Source Monitoring Conference in Nuremberg, Germany, 2024: "Open source observability for private clouds: mission impossible or not?", https://osmc.de/talks/open-source-observability-for-private-cloud-mission-impossible-or-not/, https://www.youtube.com/watch?v=Yi1_aCHoxu0
