@@ -17,6 +17,21 @@ Observability and AI conferences.
 
 **[View all DevOps, Platform Engineering & AI conferences](devops-platform-ai.md)**
 
+### Presentation Slides
+
+Explore my technical presentations organized by topic:
+
+- OpenTelemetry
+- Sustainable Observability & GreenOps
+- Observability, Metrics & Logging
+- AI, GenAI & Anomaly Detection
+- Serverless Observability
+- SRE & Reliability Engineering
+- Open Source & Neurodiversity
+
+**[Browse all presentation slides](slides.md)**
+
+
 # Author of cloud native and open source articles
 
 
