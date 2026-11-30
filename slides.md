@@ -47,7 +47,7 @@ by Diana Todea, organized by topic.
 | Carbono como Señal de Primer Nivel en OpenTelemetry | Cloud Native Quito | [View](Cloud%20Native%20Quito_Carbono_primera_clase_OpenTelemetry.pdf) · [Download](Cloud%20Native%20Quito_Carbono_primera_clase_OpenTelemetry.pdf?raw=true) |
 | Carbon as a First-Class Signal for OpenTelemetry | Cloud Native Rabat | [View](Cloud%20Native%20Rabat_Carbon_OTel_DianaTodea.pdf) · [Download](Cloud%20Native%20Rabat_Carbon_OTel_DianaTodea.pdf?raw=true) |
 | Carbon as a First-Class Signal | Observability Summit EU 2026 | [View](2026-observability-summit-eu-carbon-first-class-signal.pdf) · [Download](2026-observability-summit-eu-carbon-first-class-signal.pdf?raw=true) |
-| Open Source GreenOps in Practice | GreenIO London 2026 | [View](2026-greenio-london-open-source-greenops.pdf) · [Download](2026-greenio-london-open-source-greenops.pdf?raw=true) |
+| Open Source GreenOps in Practice | GreenIO London 2026 | [View](SPRUCE-GreenIO-London.pdf) · [Download](SPRUCE-GreenIO-London.pdf?raw=true) |
 | Sustainable Observability | FOSDEM | [View](FOSDEM-Sustainable%20observability.pdf) · [Download](FOSDEM-Sustainable%20observability.pdf?raw=true) |
 | How to Build Your Own Green Observability Pipeline | Conf42 Observability | [View](GreenObservabilityPipeline.pdf) · [Download](GreenObservabilityPipeline.pdf?raw=true) |
 | Greener Observability: A Journey Toward Sustainable Monitoring | Cloud Native Panama | [View](Greener%20Observability-%20A%20Journey%20Toward%20Sustainable%20Monitoring%20Through%20Open%20Source%20Innovation.pdf) · [Download](Greener%20Observability-%20A%20Journey%20Toward%20Sustainable%20Monitoring%20Through%20Open%20Source%20Innovation.pdf?raw=true) |
