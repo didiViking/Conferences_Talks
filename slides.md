@@ -67,7 +67,7 @@ by Diana Todea, organized by topic.
 | VictoriaLogs | Cloud Native Days France | [View](VictoriaLogs%20CND%20France-FR%20copy.pdf) · [Download](VictoriaLogs%20CND%20France-FR%20copy.pdf?raw=true) |
 | VictoriaMetrics en Vivo | Cloud Native Valencia | [View](VictoriaMetrics%20en%20Vivo-Valencia.pdf) · [Download](VictoriaMetrics%20en%20Vivo-Valencia.pdf?raw=true) |
 | Zero-Trust Telemetry | KubeCon NA 2026 | [View](2026-kubecon-na-zero-trust-telemetry.pdf) · [Download](2026-kubecon-na-zero-trust-telemetry.pdf?raw=true) |
-| An Ode to Metrics | Observability Day NA 2026 | [View](2026-observability-day-na-ode-to-metrics.pdf) · [Download](2026-observability-day-na-ode-to-metrics.pdf?raw=true) |
+| An Ode to Metrics | Observability Day NA 2026 | [View](Ode%20to%20Metrics.pdf) · [Download](Ode%20to%20Metrics.pdf?raw=true) |
 
 ## AI, GenAI & Anomaly Detection
 
