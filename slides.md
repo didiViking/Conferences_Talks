@@ -66,7 +66,7 @@ by Diana Todea, organized by topic.
 | Cutting Through Metrics Cardinality Noise | SREDay London 2025 | [View](SREday%20London%202025-Cardinality%20talk.pdf) · [Download](SREday%20London%202025-Cardinality%20talk.pdf?raw=true) |
 | VictoriaLogs | Cloud Native Days France | [View](VictoriaLogs%20CND%20France-FR%20copy.pdf) · [Download](VictoriaLogs%20CND%20France-FR%20copy.pdf?raw=true) |
 | VictoriaMetrics en Vivo | Cloud Native Valencia | [View](VictoriaMetrics%20en%20Vivo-Valencia.pdf) · [Download](VictoriaMetrics%20en%20Vivo-Valencia.pdf?raw=true) |
-| Zero-Trust Telemetry | KubeCon NA 2026 | [View](2026-kubecon-na-zero-trust-telemetry.pdf) · [Download](2026-kubecon-na-zero-trust-telemetry.pdf?raw=true) |
+| Zero-Trust Telemetry: Stopping AI-Powered Poisoning Attacks on Observability Pipelines | KubeCon NA 2026 | [View](KubeCon%20CloudNativeCon%20North%20America%202026%20-%20Zero-Trust%20Telemetry.pptx.pdf) · [Download](KubeCon%20CloudNativeCon%20North%20America%202026%20-%20Zero-Trust%20Telemetry.pptx.pdf?raw=true) |
 | An Ode to Metrics | Observability Day NA 2026 | [View](Ode%20to%20Metrics.pdf) · [Download](Ode%20to%20Metrics.pdf?raw=true) |
 
 ## AI, GenAI & Anomaly Detection
