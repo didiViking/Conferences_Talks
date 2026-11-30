@@ -96,7 +96,7 @@ by Diana Todea, organized by topic.
 
 | Presentation | Event | Slides |
 | --- | --- | --- |
-| Observing Kubernetes Policies | KCD Porto 2026 | [View](2026-kcd-porto-observing-kubernetes-policies.pdf) · [Download](2026-kcd-porto-observing-kubernetes-policies.pdf?raw=true) |
+| Observing Kubernetes Policies with Kyverno and VictoriaMetrics | Cloud Native Days Denmark 2026 · KCD Porto 2026 | [View](CND%20Denmark-Kyverno%20and%20VictoriaMetrics.pdf) · [Download](CND%20Denmark-Kyverno%20and%20VictoriaMetrics.pdf?raw=true) |
 | Observing Kubernetes Policies | CND Norway 2026 | [View](2026-cnd-norway-observing-kubernetes-policies.pdf) · [Download](2026-cnd-norway-observing-kubernetes-policies.pdf?raw=true) |
 | The Lazy Developer's Guide | CND Denmark 2026 | [View](2026-cnd-denmark-lazy-developers-guide.pdf) · [Download](2026-cnd-denmark-lazy-developers-guide.pdf?raw=true) |
 | The Lazy Developer's Guide | Devoxx Greece 2026 | [View](2026-devoxx-greece-lazy-developers-guide.pdf) · [Download](2026-devoxx-greece-lazy-developers-guide.pdf?raw=true) |
